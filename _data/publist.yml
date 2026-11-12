@@ -8,6 +8,16 @@
   highlight: 0
 
 
+- title: "Diagnose Harmonisation (DHARM): An open-source tool for the harmonisation and analysis of batch effects in MRI-derived measures"
+  image: dummy.png
+  description: ""
+  authors: Turnbull J, Bhalerao G, Nichols TE, McCarthy P, Gillis G, Blane J, Mo BZ, Warrington S, Sotiropoulos SN, Besenczi R, Alfaro-Almagro F, Smith SM, Griffanti L
+  link:
+    url: https://www.biorxiv.org/content/10.64898/2026.10.30.763051v1
+    display: (2026)
+  highlight: 0
+
+
 - title: "The TRX ecosystem for brain tractography"
   image: dummy.png
   description: ""
