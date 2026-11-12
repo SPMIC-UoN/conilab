@@ -8,6 +8,26 @@
   highlight: 0
 
 
+- title: "Quantifying fidelity of animal models through cross-species brain translation"
+  image: dummy.png
+  description: ""
+  authors: Rachmania EA, Jaroszynski C, Oh J, Sierpowska J, Camara E, de Diego-Balaguer R, Yu Y, Nichols TE, Lazari A, Klein JC, Grandjean J, Lerch JP, Sotiropoulos SN, Mars RB
+  link:
+    url: https://www.biorxiv.org
+    display: (2026)
+  highlight: 0
+
+
+- title: "Does MPPCA Denoising Reduce Cross-Vendor Variability in Diffusion MRI? A Travelling Heads Evaluation"
+  image: dummy.png
+  description: ""
+  authors: D'Antonio F, Manzano-Patron JP, Mougin O, Morgan PS, Sotiropoulos SN, Warrington S
+  link:
+    url: https://doi.org/10.17605/OSF.IO/MJ5KW
+    display: (2026)
+  highlight: 0
+
+
 - title: "Diagnose Harmonisation (DHARM): An open-source tool for the harmonisation and analysis of batch effects in MRI-derived measures"
   image: dummy.png
   description: ""
