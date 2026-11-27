@@ -26,6 +26,7 @@ The only required libraries are FSL (FMRIB Software Library) and CUDA toolkit.
 ### Downloading binaries
 
  - [RubiX for CUDA 9.2](https://github.com/SPMIC-UoN/fdt/releases/download/2103.0/rubix_cuda9.2.tar.gz)
+ - [RubiX for CUDA 12.1](https://github.com/SPMIC-UoN/fdt/releases/download/2103.0/rubix_cuda12.1.tar.gz)
 
 ## Citation
 
