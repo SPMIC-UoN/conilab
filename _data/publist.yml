@@ -38,12 +38,12 @@
   highlight: 0
 
 
-- title: "Does MPPCA Denoising Reduce Cross-Vendor Variability in Diffusion MRI? A Travelling Heads Evaluation"
+- title: "Does Denoising Reduce Cross-Vendor Variability in Diffusion MRI? A Travelling Heads Evaluation"
   image: dummy.png
   description: ""
   authors: D'Antonio F, Manzano-Patron JP, Mougin O, Morgan PS, Sotiropoulos SN, Warrington S
   link:
-    url: https://doi.org/10.17605/OSF.IO/MJ5KW
+    url: https://doi.org/10.64898/2026.11.24.768556
     display: (2026)
   highlight: 0
 
