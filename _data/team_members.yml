@@ -101,6 +101,19 @@
   erc: https://erc.europa.eu
 
 
+- name: Alexander Fezovich 
+  photo: alex.jpg
+  info: Post-doctoral Researcher, started 12/2026
+  email: alexander.fezovich2@nottingham.ac.uk
+  number_educ: 4
+  education1: , UK
+  education2: MSc
+  education3: PhD Cancer Biology, University of Nottingham, UK
+  education4: Funding Source ERC
+  external_sites: 1
+  erc: https://erc.europa.eu
+
+
 - name: Francesco D'Antonio
   photo: francesco.jpg
   info: PhD Student, started 10/2023
@@ -113,6 +126,28 @@
   orcid: https://orcid.org/0009-0003-1204-2187
 
 
+- name: Darshan Gohil
+  photo: darshan.jpeg
+  info: Research Assistant, started 12/2026
+  email: darshan.gohil@nottingham.ac.uk
+  number_educ: 3
+  education1: BEng Electronics Engineering, Mumbai University, India
+  education2: MSc Computational Neuroscience and Cognitive Robotics, University of Birmingham, UK
+  education3: Funding Source ERC
+  external_sites: 1
+  erc: https://erc.europa.eu
+
+
+- name: Meiyong Huang
+  photo: meiyong.jpeg
+  info: PhD student (visiting from UoN-Ningbo), started 10/2026
+  email: scxmh1@nottingham.ac.uk
+  number_educ: 3
+  education1: BSc Electronic Information Engineering, Chongqing University, China
+  education 2: MSc Instrumentation Science and Technology, Chongqing University, China 
+  education3: Funding Source China Scholarship Council
+  external_sites: 0
+ 
 
 - name: Martin Craig, PhD
   photo: mc.jpg
