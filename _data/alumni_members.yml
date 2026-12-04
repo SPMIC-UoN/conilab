@@ -1,10 +1,3 @@
-- name: Jose Pedro Manzano Patron
-  photo: jose.jpg
-  info: PhD (2020-2023) & Post-doctoral Researcher (2023-2026)
-  now: Now Post-doctoral Researcher, University of Oxford, UK
-  number_edu: 1
-  education1:
-
 - name: Stephania Assimopoulos
   photo: stephania.jpg
   info: Post-doctoral Researcher (2022-2026)
@@ -12,6 +5,13 @@
   number_edu: 1
   education1:
 
+- name: Jose Pedro Manzano Patron
+  photo: jose.jpg
+  info: PhD (2020-2023) & Post-doctoral Researcher (2023-2026)
+  now: Now Post-doctoral Researcher, University of Oxford, UK
+  number_edu: 1
+  education1:
+  
 - name: Mohamed Kotb Selim Kotb
   photo: mks.jpg
   info: Post-doctoral Researcher (2024-2025)
